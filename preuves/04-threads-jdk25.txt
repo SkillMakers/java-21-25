@@ -1,0 +1,2 @@
+$ java Commandes.java   (JDK 25)
+1000 commandes en 188 ms

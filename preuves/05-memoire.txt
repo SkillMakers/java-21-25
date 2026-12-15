@@ -1,0 +1,5 @@
+$ java -Xmx1g Memoire.java
+JDK 21                          : 5 millions d'objets : 145 Mo (5000000)
+JDK 25                          : 5 millions d'objets : 144 Mo (5000000)
+JDK 25 -XX:+UseCompactObjectHeaders : 5 millions d'objets : 104 Mo (5000000)
+JDK 21 -XX:+UseCompactObjectHeaders : Unrecognized VM option 'UseCompactObjectHeaders'

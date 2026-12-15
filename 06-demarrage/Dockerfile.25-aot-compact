@@ -1,0 +1,6 @@
+FROM eclipse-temurin:25-jdk
+WORKDIR /app
+COPY app/ .
+# Les options de l'entrainement et du lancement doivent etre les memes, sinon Java ignore le cache.
+RUN java -XX:+UseCompactObjectHeaders -XX:AOTCacheOutput=app.aot -Dspring.context.exit=onRefresh -jar boutique-1.0.jar
+CMD ["java", "-XX:+UseCompactObjectHeaders", "-XX:AOTCache=app.aot", "-jar", "boutique-1.0.jar"]

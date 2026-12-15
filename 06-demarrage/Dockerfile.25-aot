@@ -1,0 +1,7 @@
+FROM eclipse-temurin:25-jdk
+WORKDIR /app
+COPY app/ .
+# Entrainement : l'appli demarre une fois, Java enregistre ce qu'il a charge dans app.aot.
+# Les options de lancement doivent etre les memes que celles de l'entrainement.
+RUN java -XX:AOTCacheOutput=app.aot -Dspring.context.exit=onRefresh -jar boutique-1.0.jar
+CMD ["java", "-XX:AOTCache=app.aot", "-jar", "boutique-1.0.jar"]

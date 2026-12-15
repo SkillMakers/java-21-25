@@ -1,0 +1,6 @@
+$ java Bonjour.java / Panier.java   (JDK 25)
+Bonjour depuis Java 25
+Colis : [Clavier, Souris]
+Colis : [Ecran, Cable]
+Commande refusee : panier vide
+Total : 215 euros

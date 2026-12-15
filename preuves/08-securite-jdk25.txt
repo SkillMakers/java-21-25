@@ -1,0 +1,4 @@
+$ java -Djava.security.manager=allow Securite.java   (JDK 25)
+Error occurred during initialization of VM
+java.lang.Error: A command line option has attempted to allow or enable the Security Manager. Enabling a Security Manager is not supported.
+

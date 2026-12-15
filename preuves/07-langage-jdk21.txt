@@ -1,0 +1,20 @@
+$ java Bonjour.java / Panier.java   (JDK 21)
+Bonjour.java:1: error: unnamed classes are a preview feature and are disabled by default.
+void main() {
+^
+  (use --enable-preview to enable unnamed classes)
+1 error
+error: compilation failed
+Panier.java:1: error: '.' expected
+import module java.base;
+             ^
+Panier.java:33: error: unnamed variables are a preview feature and are disabled by default.
+    } catch (IllegalArgumentException _) {
+                                      ^
+  (use --enable-preview to enable unnamed variables)
+Panier.java:21: error: unnamed classes are a preview feature and are disabled by default.
+void main() {
+^
+  (use --enable-preview to enable unnamed classes)
+3 errors
+error: compilation failed

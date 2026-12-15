@@ -1,0 +1,25 @@
+Spring Boot 4.2.0, 6 demarrages par image (Docker Desktop, 8 coeurs)
+21 : in 4.699 seconds
+21 : in 4.829 seconds
+21 : in 4.27 seconds
+21 : in 4.177 seconds
+21 : in 4.412 seconds
+21 : in 4.329 seconds
+25 : in 4.718 seconds
+25 : in 4.644 seconds
+25 : in 4.84 seconds
+25 : in 4.598 seconds
+25 : in 4.619 seconds
+25 : in 4.877 seconds
+25-aot : in 2.405 seconds
+25-aot : in 2.322 seconds
+25-aot : in 2.322 seconds
+25-aot : in 2.474 seconds
+25-aot : in 2.467 seconds
+25-aot : in 2.699 seconds
+25-aot-compact : in 2.521 seconds
+25-aot-compact : in 2.548 seconds
+25-aot-compact : in 2.533 seconds
+25-aot-compact : in 2.583 seconds
+25-aot-compact : in 2.396 seconds
+25-aot-compact : in 2.38 seconds

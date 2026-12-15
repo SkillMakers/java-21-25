@@ -1,0 +1,3 @@
+$ java -XX:+UseCompactObjectHeaders -XX:AOTCache=app.aot -jar boutique-1.0.jar   (cache cree sans l'option)
+[0.017s][warning][aot] Unable to use AOT cache.
+Started BoutiqueApplication in 5.256 seconds

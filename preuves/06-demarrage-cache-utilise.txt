@@ -1,0 +1,2 @@
+[0.014s][info][aot] Opened AOT cache app.aot.
+[0.015s][info][aot] The AOT cache was created with UseCompressedOops = 1, UseCompressedClassPointers = 1, UseCompactObjectHeaders = 0

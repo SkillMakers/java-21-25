@@ -1,0 +1,22 @@
+$ mvn compile   (JDK 25, pom sans annotationProcessorPaths)
+[ERROR] COMPILATION ERROR : 
+[ERROR] /demo/02-maven/src/main/java/demo/Client.java:[12,10] cannot find symbol
+  symbol:   method setNom(java.lang.String)
+  location: variable c of type demo.Client
+[ERROR] /demo/02-maven/src/main/java/demo/Client.java:[13,43] cannot find symbol
+  symbol:   method getNom()
+  location: variable c of type demo.Client
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project boutique: Compilation failure: Compilation failure: 
+[ERROR] /demo/02-maven/src/main/java/demo/Client.java:[12,10] cannot find symbol
+[ERROR]   symbol:   method setNom(java.lang.String)
+[ERROR]   location: variable c of type demo.Client
+[ERROR] /demo/02-maven/src/main/java/demo/Client.java:[13,43] cannot find symbol
+[ERROR]   symbol:   method getNom()
+[ERROR]   location: variable c of type demo.Client
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

@@ -1,0 +1,13 @@
+$ java -Djava.security.manager=allow Securite.java   (JDK 21)
+Securite.java:3: warning: [removal] SecurityManager in java.lang has been deprecated and marked for removal
+        System.setSecurityManager(new SecurityManager());
+                                      ^
+Securite.java:3: warning: [removal] setSecurityManager(SecurityManager) in System has been deprecated and marked for removal
+        System.setSecurityManager(new SecurityManager());
+              ^
+2 warnings
+WARNING: A terminally deprecated method in java.lang.System has been called
+WARNING: System::setSecurityManager has been called by Securite (file:/demo/08-securite/Securite.java)
+WARNING: Please consider reporting this to the maintainers of Securite
+WARNING: System::setSecurityManager will be removed in a future release
+Security Manager actif

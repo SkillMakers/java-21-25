@@ -1,0 +1,12 @@
+$ javac -cp lombok.jar Client.java   (JDK 25)
+src/Client.java:10: error: cannot find symbol
+        c.setNom("Amina");
+         ^
+  symbol:   method setNom(String)
+  location: variable c of type Client
+src/Client.java:11: error: cannot find symbol
+        System.out.println("Client : " + c.getNom());
+                                          ^
+  symbol:   method getNom()
+  location: variable c of type Client
+2 errors
